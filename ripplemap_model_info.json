@@ -1,0 +1,7 @@
+{
+    "project": "RippleMap AI",
+    "algorithm": "Random Forest Classifier",
+    "training_records": 800,
+    "testing_records": 200,
+    "accuracy": 93.5
+}
